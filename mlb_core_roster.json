@@ -1,0 +1,127 @@
+{
+  "season": "2026",
+  "organization": "Major League Baseball (MLB)",
+  "last_updated": "2026-01-30",
+  "teams": [
+    {
+      "team_name": "Los Angeles Dodgers",
+      "abbreviation": "LAD",
+      "estimated_payroll": "$411,972,413",
+      "core_roster": [
+        {"name": "Kyle Tucker", "position": "OF", "salary": "$55,000,000"},
+        {"name": "Shohei Ohtani", "position": "TWP", "salary": "$28,216,944"},
+        {"name": "Tyler Glasnow", "position": "SP", "salary": "$32,500,000"},
+        {"name": "Mookie Betts", "position": "IF/OF", "salary": "$25,167,520"},
+        {"name": "Freddie Freeman", "position": "1B", "salary": "$22,874,920"}
+      ]
+    },
+    {
+      "team_name": "New York Mets",
+      "abbreviation": "NYM",
+      "estimated_payroll": "$385,718,064",
+      "core_roster": [
+        {"name": "Juan Soto", "position": "OF", "salary": "$61,875,000"},
+        {"name": "Bo Bichette", "position": "SS", "salary": "$42,000,000"},
+        {"name": "Francisco Lindor", "position": "SS", "salary": "$32,477,821"},
+        {"name": "Luis Robert Jr.", "position": "OF", "salary": "$20,000,000"},
+        {"name": "Freddy Peralta", "position": "SP", "salary": "$15,500,000"}
+      ]
+    },
+    {
+      "team_name": "New York Yankees",
+      "abbreviation": "NYY",
+      "estimated_payroll": "$324,020,833",
+      "core_roster": [
+        {"name": "Cody Bellinger", "position": "1B/OF", "salary": "$52,500,000"},
+        {"name": "Aaron Judge", "position": "OF", "salary": "$40,000,000"},
+        {"name": "Gerrit Cole", "position": "SP", "salary": "$36,000,000"},
+        {"name": "Giancarlo Stanton", "position": "DH", "salary": "$29,000,000"},
+        {"name": "Carlos Rodon", "position": "SP", "salary": "$27,833,333"}
+      ]
+    },
+    {
+      "team_name": "Philadelphia Phillies",
+      "abbreviation": "PHI",
+      "estimated_payroll": "$325,895,437",
+      "core_roster": [
+        {"name": "Zack Wheeler", "position": "SP", "salary": "$42,000,000"},
+        {"name": "Bryce Harper", "position": "1B", "salary": "$27,538,462"},
+        {"name": "Trea Turner", "position": "SS", "salary": "$27,272,727"},
+        {"name": "Aaron Nola", "position": "SP", "salary": "$24,571,428"},
+        {"name": "Kyle Schwarber", "position": "DH", "salary": "$30,000,000"}
+      ]
+    },
+    {
+      "team_name": "Toronto Blue Jays",
+      "abbreviation": "TOR",
+      "estimated_payroll": "$312,390,459",
+      "core_roster": [
+        {"name": "Vladimir Guerrero Jr.", "position": "1B", "salary": "$40,214,285"},
+        {"name": "Dylan Cease", "position": "SP", "salary": "$25,285,714"},
+        {"name": "George Springer", "position": "OF", "salary": "$24,166,667"},
+        {"name": "Kevin Gausman", "position": "SP", "salary": "$23,000,000"},
+        {"name": "Kazuma Okamoto", "position": "IF", "salary": "$15,000,000"}
+      ]
+    },
+    {
+      "team_name": "Boston Red Sox",
+      "abbreviation": "BOS",
+      "estimated_payroll": "$275,293,051",
+      "core_roster": [
+        {"name": "Sonny Gray", "position": "SP", "salary": "$31,000,000"},
+        {"name": "Ranger Suarez", "position": "SP", "salary": "$26,000,000"},
+        {"name": "Rafael Devers", "position": "3B", "salary": "$27,000,000"},
+        {"name": "Trevor Story", "position": "SS", "salary": "$25,000,000"},
+        {"name": "Garrett Crochet", "position": "SP", "salary": "$24,800,000"}
+      ]
+    },
+    {
+      "team_name": "Chicago Cubs",
+      "abbreviation": "CHC",
+      "estimated_payroll": "$257,662,380",
+      "core_roster": [
+        {"name": "Alex Bregman", "position": "3B", "salary": "$35,000,000"},
+        {"name": "Dansby Swanson", "position": "SS", "salary": "$28,000,000"},
+        {"name": "Shota Imanaga", "position": "SP", "salary": "$22,025,000"},
+        {"name": "Seiya Suzuki", "position": "OF", "salary": "$18,000,000"},
+        {"name": "Ian Happ", "position": "OF", "salary": "$18,000,000"}
+      ]
+    },
+    {
+      "team_name": "Arizona Diamondbacks",
+      "abbreviation": "ARI",
+      "estimated_payroll": "$224,526,577",
+      "core_roster": [
+        {"name": "Corbin Burnes", "position": "SP", "salary": "$30,833,333"},
+        {"name": "Nolan Arenado", "position": "3B", "salary": "$27,000,000"},
+        {"name": "Zac Gallen", "position": "SP", "salary": "$21,500,000"},
+        {"name": "Ketel Marte", "position": "2B", "salary": "$16,400,000"},
+        {"name": "Corbin Carroll", "position": "OF", "salary": "$12,632,000"}
+      ]
+    },
+    {
+      "team_name": "Baltimore Orioles",
+      "abbreviation": "BAL",
+      "estimated_payroll": "$198,658,666",
+      "core_roster": [
+        {"name": "Pete Alonso", "position": "1B", "salary": "$31,000,000"},
+        {"name": "Adley Rutschman", "position": "C", "salary": "$12,500,000"},
+        {"name": "Gunnar Henderson", "position": "SS", "salary": "$11,200,000"},
+        {"name": "Jackson Holliday", "position": "2B", "salary": "$780,000"},
+        {"name": "Grayson Rodriguez", "position": "SP", "salary": "$3,500,000"}
+      ]
+    },
+    {
+      "team_name": "Houston Astros",
+      "abbreviation": "HOU",
+      "estimated_payroll": "$248,594,994",
+      "core_roster": [
+        {"name": "Jose Altuve", "position": "2B", "salary": "$33,000,000"},
+        {"name": "Yordan Alvarez", "position": "DH/LF", "salary": "$26,833,333"},
+        {"name": "Tatsuya Imai", "position": "SP", "salary": "$18,000,000"},
+        {"name": "Josh Hader", "position": "RP", "salary": "$19,000,000"},
+        {"name": "Framber Valdez", "position": "SP", "salary": "$22,500,000"}
+      ]
+    }
+  ]
+}

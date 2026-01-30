@@ -1,0 +1,186 @@
+{
+  "season": "2025-2026",
+  "data_type": "Full Roster & Salaries (Top Core Players)",
+  "teams": [
+    {
+      "team": "Philadelphia 76ers",
+      "players": [
+        {"name": "Joel Embiid", "pos": "C", "salary": "$55,224,526"},
+        {"name": "Paul George", "pos": "F", "salary": "$51,666,090"},
+        {"name": "Tyrese Maxey", "pos": "G", "salary": "$37,958,760"},
+        {"name": "Kelly Oubre Jr.", "pos": "F", "salary": "$8,500,000"}
+      ]
+    },
+    {
+      "team": "Milwaukee Bucks",
+      "players": [
+        {"name": "Giannis Antetokounmpo", "pos": "F", "salary": "$54,126,450"},
+        {"name": "Damian Lillard", "pos": "G", "salary": "$48,787,676"},
+        {"name": "Kevin Porter Jr.", "pos": "G", "salary": "$5,250,000"},
+        {"name": "Gary Trent Jr.", "pos": "G", "salary": "$3,800,000"}
+      ]
+    },
+    {
+      "team": "Cleveland Cavaliers",
+      "players": [
+        {"name": "Donovan Mitchell", "pos": "G", "salary": "$46,394,100"},
+        {"name": "Evan Mobley", "pos": "F/C", "salary": "$46,394,100"},
+        {"name": "Darius Garland", "pos": "G", "salary": "$39,446,090"},
+        {"name": "Lonzo Ball", "pos": "G", "salary": "$21,395,348"}
+      ]
+    },
+    {
+      "team": "Sacramento Kings",
+      "players": [
+        {"name": "Zach LaVine", "pos": "G", "salary": "$47,499,660"},
+        {"name": "Domantas Sabonis", "pos": "C", "salary": "$42,336,000"},
+        {"name": "Keegan Murray", "pos": "F", "salary": "$11,144,880"},
+        {"name": "Dennis Schröder", "pos": "G", "salary": "$13,000,000"}
+      ]
+    },
+    {
+      "team": "Washington Wizards",
+      "players": [
+        {"name": "Trae Young", "pos": "G", "salary": "$45,999,660"},
+        {"name": "Khris Middleton", "pos": "F", "salary": "$33,296,296"},
+        {"name": "Alex Sarr", "pos": "C/F", "salary": "$12,300,000"},
+        {"name": "Bilal Coulibaly", "pos": "F", "salary": "$7,275,600"}
+      ]
+    },
+    {
+      "team": "Toronto Raptors",
+      "players": [
+        {"name": "Scottie Barnes", "pos": "F", "salary": "$38,661,750"},
+        {"name": "Brandon Ingram", "pos": "F", "salary": "$38,095,238"},
+        {"name": "Immanuel Quickley", "pos": "G", "salary": "$32,500,000"},
+        {"name": "RJ Barrett", "pos": "G/F", "salary": "$29,607,143"}
+      ]
+    },
+    {
+      "team": "Indiana Pacers",
+      "players": [
+        {"name": "Tyrese Haliburton", "pos": "G", "salary": "$45,550,512"},
+        {"name": "Pascal Siakam", "pos": "F", "salary": "$45,550,512"},
+        {"name": "Myles Turner", "pos": "C", "salary": "$20,950,000"},
+        {"name": "Bennedict Mathurin", "pos": "G/F", "salary": "$9,187,560"}
+      ]
+    },
+    {
+      "team": "Minnesota Timberwolves",
+      "players": [
+        {"name": "Anthony Edwards", "pos": "G", "salary": "$45,550,512"},
+        {"name": "Rudy Gobert", "pos": "C", "salary": "$35,000,000"},
+        {"name": "Julius Randle", "pos": "F", "salary": "$30,935,520"},
+        {"name": "Donte DiVincenzo", "pos": "G", "salary": "$12,222,222"}
+      ]
+    },
+    {
+      "team": "Memphis Grizzlies",
+      "players": [
+        {"name": "Ja Morant", "pos": "G", "salary": "$39,446,090"},
+        {"name": "Jaren Jackson Jr.", "pos": "F/C", "salary": "$35,000,000"},
+        {"name": "Marcus Smart", "pos": "G", "salary": "$21,560,345"},
+        {"name": "Santi Aldama", "pos": "F", "salary": "$17,500,000"}
+      ]
+    },
+    {
+      "team": "Orlando Magic",
+      "players": [
+        {"name": "Franz Wagner", "pos": "F", "salary": "$38,661,750"},
+        {"name": "Desmond Bane", "pos": "G", "salary": "$36,725,670"},
+        {"name": "Jalen Suggs", "pos": "G", "salary": "$35,000,000"},
+        {"name": "Paolo Banchero", "pos": "F", "salary": "$15,335,040"}
+      ]
+    },
+    {
+      "team": "Miami Heat",
+      "players": [
+        {"name": "Bam Adebayo", "pos": "C", "salary": "$37,096,620"},
+        {"name": "Tyler Herro", "pos": "G", "salary": "$31,000,000"},
+        {"name": "Andrew Wiggins", "pos": "F", "salary": "$28,223,214"},
+        {"name": "Terry Rozier", "pos": "G", "salary": "$26,643,031"}
+      ]
+    },
+    {
+      "team": "New Orleans Pelicans",
+      "players": [
+        {"name": "Zion Williamson", "pos": "F", "salary": "$39,446,090"},
+        {"name": "Jordan Poole", "pos": "G", "salary": "$31,848,215"},
+        {"name": "Dejounte Murray", "pos": "G", "salary": "$29,523,810"},
+        {"name": "Kevon Looney", "pos": "C", "salary": "$8,000,000"}
+      ]
+    },
+    {
+      "team": "Detroit Pistons",
+      "players": [
+        {"name": "Cade Cunningham", "pos": "G", "salary": "$46,394,100"},
+        {"name": "Caris LeVert", "pos": "G/F", "salary": "$14,500,000"},
+        {"name": "Tobias Harris", "pos": "F", "salary": "$26,000,000"},
+        {"name": "Jalen Duren", "pos": "C", "salary": "$6,483,120"}
+      ]
+    },
+    {
+      "team": "Charlotte Hornets",
+      "players": [
+        {"name": "LaMelo Ball", "pos": "G", "salary": "$37,958,760"},
+        {"name": "Miles Bridges", "pos": "F", "salary": "$23,500,000"},
+        {"name": "Brandon Miller", "pos": "F", "salary": "$11,424,600"},
+        {"name": "Mason Plumlee", "pos": "C", "salary": "$3,600,000"}
+      ]
+    },
+    {
+      "team": "Brooklyn Nets",
+      "players": [
+        {"name": "Michael Porter Jr.", "pos": "F", "salary": "$38,333,050"},
+        {"name": "Nic Claxton", "pos": "C", "salary": "$25,500,000"},
+        {"name": "Egor Demin", "pos": "G/F", "salary": "$9,500,000"},
+        {"name": "Cam Thomas", "pos": "G", "salary": "$18,500,000"}
+      ]
+    },
+    {
+      "team": "Utah Jazz",
+      "players": [
+        {"name": "Lauri Markkanen", "pos": "F", "salary": "$46,394,100"},
+        {"name": "John Collins", "pos": "F/C", "salary": "$26,580,000"},
+        {"name": "Collin Sexton", "pos": "G", "salary": "$19,150,000"},
+        {"name": "Cody Williams", "pos": "F", "salary": "$8,650,200"}
+      ]
+    },
+    {
+      "team": "Portland Trail Blazers",
+      "players": [
+        {"name": "Jrue Holiday", "pos": "G", "salary": "$32,400,000"},
+        {"name": "Jerami Grant", "pos": "F", "salary": "$32,000,001"},
+        {"name": "Deandre Ayton", "pos": "C", "salary": "$35,550,000"},
+        {"name": "Scoot Henderson", "pos": "G", "salary": "$10,250,000"}
+      ]
+    },
+    {
+      "team": "Chicago Bulls",
+      "players": [
+        {"name": "Coby White", "pos": "G", "salary": "$12,857,143"},
+        {"name": "Josh Giddey", "pos": "G/F", "salary": "$28,000,000"},
+        {"name": "Nikola Vucevic", "pos": "C", "salary": "$20,000,000"},
+        {"name": "Tre Jones", "pos": "G", "salary": "$8,000,000"}
+      ]
+    },
+    {
+      "team": "Atlanta Hawks",
+      "players": [
+        {"name": "Jalen Johnson", "pos": "F", "salary": "$24,400,000"},
+        {"name": "CJ McCollum", "pos": "G", "salary": "$33,333,333"},
+        {"name": "Zaccharie Risacher", "pos": "F", "salary": "$12,900,000"},
+        {"name": "Luke Kennard", "pos": "G", "salary": "$11,000,000"}
+      ]
+    },
+    {
+      "team": "Los Angeles Clippers",
+      "players": [
+        {"name": "Kawhi Leonard", "pos": "F", "salary": "$50,000,000"},
+        {"name": "James Harden", "pos": "G", "salary": "$39,182,693"},
+        {"name": "Brook Lopez", "pos": "C", "salary": "$9,000,000"},
+        {"name": "Norman Powell", "pos": "G", "salary": "$20,484,130"}
+      ]
+    }
+  ]
+}
